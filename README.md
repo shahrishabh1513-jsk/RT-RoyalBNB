@@ -4,7 +4,7 @@
       <img src="https://github.com/user-attachments/assets/90c19f97-8b0b-4df1-96c4-a288d337503c" width="110" alt="Shah Rishabh badge logo"/>
     </td>
     <td width="60%" align="center" valign="middle">
-      <img src="./assets/royal-bnb-gold.png" width="230" alt="RT Royal BNB logo"/>
+      <img src="https://github.com/user-attachments/assets/1006ece9-f389-421f-ac9d-bc60bc8d8388" width="230" alt="RT Royal BNB logo"/>
     </td>
     <td width="20%" align="center" valign="middle">
       <img src="https://github.com/user-attachments/assets/41de0edc-f0a3-474a-9156-d8b3d10d41ba" width="110" alt="Shah Rishabh badge logo"/>
@@ -13,8 +13,8 @@
 </table>
 
 <div align="center">
+<img width="900" height="728" alt="royal_bnb_gold" src="https://github.com/user-attachments/assets/1006ece9-f389-421f-ac9d-bc60bc8d8388" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,55:7E22CE,100:F5B301&height=150&section=header&text=Royal%20Stays%20Across%20India&fontSize=38&fontColor=ffffff&fontAlignY=45" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=F5B301&center=true&vCenter=true&width=760&lines=India+Premier+Heritage+Hospitality+Platform;Palace+Stays+Havelis+Luxury+Retreats;Book+Royal+Stays+or+List+Your+Property;Built+with+HTML+CSS+and+JavaScript" alt="Typing SVG" />
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="center">
 <a href="https://shahrishabh1513-jsk.github.io/RT-RoyalBNB/" target="_blank">
-<img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fshahrishabh1513-jsk.github.io%2FRT-RoyalBNB%2F?w=1400" width="100%" alt="RT RoyalBNB home page"/>
+<img src="https://github.com/user-attachments/assets/dddff8e5-ac1b-469f-bbf7-c579bc4c9863" width="100%" alt="RT RoyalBNB home page"/>
 </a>
 </td>
 </tr>
@@ -85,15 +85,15 @@
 <table width="90%">
 <tr>
 <td align="center" width="50%">
-<b>🏰 Heritage Homes</b><br/><br/>
+<b>🏰 Facilities </b><br/><br/>
 <a href="https://shahrishabh1513-jsk.github.io/RT-RoyalBNB/listing.html" target="_blank">
-<img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fshahrishabh1513-jsk.github.io%2FRT-RoyalBNB%2Flisting.html?w=1000" width="100%" alt="Heritage Homes page"/>
+<img src="https://github.com/user-attachments/assets/2c2733ba-c59b-423d-816a-80d0f241cb28" width="100%" alt="Heritage Homes page"/>
 </a>
 </td>
 <td align="center" width="50%">
-<b>⭐ Guest Reviews</b><br/><br/>
+<b>⭐ Hotels Book</b><br/><br/>
 <a href="https://shahrishabh1513-jsk.github.io/RT-RoyalBNB/reviews.html" target="_blank">
-<img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fshahrishabh1513-jsk.github.io%2FRT-RoyalBNB%2Freviews.html?w=1000" width="100%" alt="Reviews page"/>
+<img src="https://github.com/user-attachments/assets/195cf001-ab42-4c09-8f20-232f2a6d24c2" width="100%" alt="Reviews page"/>
 </a>
 </td>
 </tr>
